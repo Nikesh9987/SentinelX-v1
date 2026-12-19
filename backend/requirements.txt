@@ -1,0 +1,17 @@
+# SentinelX — Next-Gen AI SIEM | Author: Nikesh Mandal
+# Python 3.11+ | Windows 10/11 | install: pip install -r requirements.txt
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+SQLAlchemy==2.0.36
+#psycopg2-binary==2.9.10
+python-dotenv==1.0.1
+PyYAML==6.0.2
+httpx==0.28.1
+python-multipart==0.0.20
+rich==13.9.4
+
+# Windows Event Log access for agent.py (installs only on Windows)
+pywin32==308; sys_platform == "win32"
